@@ -1,0 +1,13 @@
+{
+  "evidence": "planned requirement / hypothetical nameplate hours",
+  "power_requirement_mw": 512,
+  "nameplate_mwh_day": 12288,
+  "fresh_m3_day": 246,
+  "recycled_m3_day": 61,
+  "total_m3_day": 307,
+  "fresh_per_nameplate_mwh": 0.02001953125,
+  "total_per_nameplate_mwh": 0.024983723958333332,
+  "illustrative_1_8_m3_mwh_scenario_m3_day": 22118.4,
+  "illustrative_scenario_to_fresh_requirement_ratio": 89.91219512195123,
+  "warning": "Different boundaries: constant cooling consumption coefficient vs planned fresh project requirement; not measured savings."
+}

@@ -1,0 +1,76 @@
+{
+  "status": "STATIC_SCREEN_ONLY",
+  "diagnostics": [
+    {
+      "mandal": "Visakhapatnam Rural",
+      "sector_sum_minus_reported_total_ham": 0.016799999999989268,
+      "computed_stage_pct": 81.94564448982798,
+      "reported_stage_pct": 81.95
+    },
+    {
+      "mandal": "Anandapuram",
+      "sector_sum_minus_reported_total_ham": -0.017099999999913962,
+      "computed_stage_pct": 31.8424226923489,
+      "reported_stage_pct": 31.84
+    },
+    {
+      "mandal": "Rambilli",
+      "sector_sum_minus_reported_total_ham": -0.060000000000002274,
+      "computed_stage_pct": 16.632730926004747,
+      "reported_stage_pct": 16.63273093
+    }
+  ],
+  "equal_pulse_246_full_local": [
+    {
+      "mandal": "Visakhapatnam Rural",
+      "site": "Adavivaram-Mudasarlova",
+      "freshwater_scenario_m3_day": 246,
+      "local_gw_fraction": 1,
+      "annual_increment_m3": 89790,
+      "base_stage_pct": 81.94564448982798,
+      "stage_increment_pp": 3.526431545047522,
+      "scenario_stage_pct": 85.4720760348755,
+      "share_reported_future_availability_pct": 21.65701881331404,
+      "additional_local_gw_to_90pct_m3_day": 561.8630136986301,
+      "additional_local_gw_to_100pct_m3_day": 1259.4520547945206
+    },
+    {
+      "mandal": "Anandapuram",
+      "site": "Tarluvada",
+      "freshwater_scenario_m3_day": 246,
+      "local_gw_fraction": 1,
+      "annual_increment_m3": 89790,
+      "base_stage_pct": 31.8424226923489,
+      "stage_increment_pp": 0.31033660409703767,
+      "scenario_stage_pct": 32.152759296445936,
+      "share_reported_future_availability_pct": 0.4947870745900194,
+      "additional_local_gw_to_90pct_m3_day": 46100.79452054795,
+      "additional_local_gw_to_100pct_m3_day": 54027.67123287671
+    },
+    {
+      "mandal": "Rambilli",
+      "site": "Rambilli",
+      "freshwater_scenario_m3_day": 246,
+      "local_gw_fraction": 1,
+      "annual_increment_m3": 89790,
+      "base_stage_pct": 16.632730926004747,
+      "stage_increment_pp": 0.3443039722072036,
+      "scenario_stage_pct": 16.97703489821195,
+      "share_reported_future_availability_pct": 0.41601223156577943,
+      "additional_local_gw_to_90pct_m3_day": 52419.808219178085,
+      "additional_local_gw_to_100pct_m3_day": 59564.65753424657
+    }
+  ],
+  "reported_pipeline_mld_if_continuous": 110.09589954969601,
+  "water_balance_design_m3_day": {
+    "fresh": 246,
+    "internal_recycled": 61,
+    "gross_use": 307,
+    "domestic_wastewater": 22,
+    "equipment_cleaning_wastewater": 39
+  },
+  "input_sha256": {
+    "mandal_2024.csv": "192fb43679f77268a92db3d3f193cea909e8c949e6b8066647eac876beb6569e",
+    "source_ledger.csv": "fae7ce16aaeb3405f4da80071ff3586b8bd684c0ebbd55e40053c3964e911073"
+  }
+}
