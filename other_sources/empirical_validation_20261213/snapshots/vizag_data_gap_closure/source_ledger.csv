@@ -1,0 +1,12 @@
+source_id,evidence_class,status,url,scope
+GWRA2024,official_estimate,table_transcribed,https://cgwb.gov.in/cgwbpnm/public/uploads/documents/1748236616187388804file.pdf#page=101,Annexure mandal table rows 74 76 614; screenshot unavailable
+GO472,government_order,document_inspected,https://stopdirtydatacenters.org/media/resources/files/2026REV_MS472_E.pdf,2026-07-30 land allotment; not hydraulic source mapping
+MUD_EC,proponent_design_reported_in_clearance,document_inspected,https://data.opencity.in/dataset/db30f1db-1d19-45cd-ba5b-537f056718a8/resource/dd7bd503-884f-4040-a7d1-6dd34957729b/download/sia-certificate.pdf#page=2,Section II water accounting; screenshot unavailable
+NAQUIM2,official_hydrogeologic_report,document_inspected,https://www.cgwb.gov.in/cgwbpnm/public/uploads/documents/1750331736769645187file.pdf#page=131,Sections 3 and 9-10; annexures well logs and pumping tests; screenshot unavailable
+GW_TELEM,official_catalog,raw_download_blocked,https://nwdp.nwic.gov.in/dataset/ground-water-level-telemetry-hourly-andhra-pradesh-ground-water-department,2021-2025 and 2026 onward; no raw data verified
+GW_MANUAL,official_catalog,raw_download_blocked,https://nwdp.nwic.gov.in/en/dataset/andhra-pradesh-gw-sf,monthly 2002-2026
+RAIN,official_catalog,raw_download_blocked,https://nwdp.nwic.gov.in/en/dataset/rainfall-andhra-pradesh-telemetry-hourly,hourly rainfall
+PIPELINE,secondary_reporting,proposal_only,https://timesofindia.indiatimes.com/city/vijayawada/1150-cr-water-project-for-data-hubs-in-vizag-region/articleshow/134293341.cms,45 cusecs proposed for regional data centers; not delivered volume
+PAIR_EC,secondary_reporting,aggregate_only,https://www.thenewsminute.com/andhra-pradesh/vizag-google-adani-ai-data-centre-state-govt-rushed-environmental-clearance-activists-allege,446 KLD fresh combined Tarluvada and Rambilli; not site split
+WEST_TRENTON,official_catalog,raw_download_blocked,https://www.usgs.gov/data/pumping-rate-drawdown-and-atmospheric-pressure-data-hydraulic-tomography-experiment-former,48 controlled pumping tests
+AAU,scientific_dataset_catalog,raw_download_blocked,https://zenodo.org/records/24831920,controlled thermal energy data
