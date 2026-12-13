@@ -1,0 +1,55 @@
+source_id,url,evidence_class,access_status,notes
+META2026,https://sustainability.atmeta.com/wp-content/uploads/2026/08/Meta-2026-Sustainability-Report.pdf,primary operator report,transcribed,Global snapshot README; pp74–76; screenshot failed
+MS2026,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf,primary operator report,transcribed,"Table 15; visual verification, estimates possible"
+GOOGLE2026,https://sustainability.google/files/google-2026-environmental-report.pdf,primary operator report,transcribed,2025 table; screenshot failed
+GOOGLE_PANEL_UPSTREAM,https://github.com/DumitruAndriuta/data-centre-water-energy/blob/main/data/panel_water_merged_2022_2025.csv,secondary transcription,numerical transcription acquired,blob be2e368989be93a7f6cda9972289343c8c49bee7
+ESIF_MURPHY,https://github.com/M-D-Murphy/Data-Centre-Waste-Heat,measured thermal dataset,"monthly table, remote March audit",commit f2f733afb2e788a7a8ba1145f2f4d0762ecff133; raw not retained
+NREL_TOWER,https://www.nrel.gov/docs/fy19osti/73911.pdf,field study appendix,table transcription,145 printed daily rows; screenshot failed
+MGHPCC,https://lass.cs.umass.edu/papers/pdf/mghpcc-ic.pdf,field study figure,approximate digitization,"24 values, heuristic tolerance"
+DALLES_PROXY,https://datacenterfactcheck.org/articles/measured-water-use,secondary city delivery transcription,annual proxy,official workbook not acquired
+DALLES_CITY,https://www.thedalles.gov/business/google_data_centers/index.php,municipal catalog,workbook listed,source mapping unresolved
+UMATILLA,https://pubs.usgs.gov/publication/ofr20231081/full,published fitted intervention responses,arithmetic replay,table 4; no raw data
+GWRA2024,https://cgwb.gov.in/cgwbpnm/public/uploads/documents/1748236616187388804file.pdf#page=101,official_estimate,table_transcribed,Annexure mandal table rows 74 76 614; screenshot unavailable
+GO472,https://stopdirtydatacenters.org/media/resources/files/2026REV_MS472_E.pdf,government_order,document_inspected,2026-07-30 land allotment; not hydraulic source mapping
+MUD_EC,https://data.opencity.in/dataset/db30f1db-1d19-45cd-ba5b-537f056718a8/resource/dd7bd503-884f-4040-a7d1-6dd34957729b/download/sia-certificate.pdf#page=2,proponent_design_reported_in_clearance,document_inspected,Section II water accounting; screenshot unavailable
+NAQUIM2,https://www.cgwb.gov.in/cgwbpnm/public/uploads/documents/1750331736769645187file.pdf#page=131,official_hydrogeologic_report,document_inspected,Sections 3 and 9-10; annexures well logs and pumping tests; screenshot unavailable
+GW_TELEM,https://nwdp.nwic.gov.in/dataset/ground-water-level-telemetry-hourly-andhra-pradesh-ground-water-department,official_catalog,raw_download_blocked,2021-2025 and 2026 onward; no raw data verified
+GW_MANUAL,https://nwdp.nwic.gov.in/en/dataset/andhra-pradesh-gw-sf,official_catalog,raw_download_blocked,monthly 2002-2026
+RAIN,https://nwdp.nwic.gov.in/en/dataset/rainfall-andhra-pradesh-telemetry-hourly,official_catalog,raw_download_blocked,hourly rainfall
+PIPELINE,https://timesofindia.indiatimes.com/city/vijayawada/1150-cr-water-project-for-data-hubs-in-vizag-region/articleshow/134293341.cms,secondary_reporting,proposal_only,45 cusecs proposed for regional data centers; not delivered volume
+PAIR_EC,https://www.thenewsminute.com/andhra-pradesh/vizag-google-adani-ai-data-centre-state-govt-rushed-environmental-clearance-activists-allege,secondary_reporting,aggregate_only,446 KLD fresh combined Tarluvada and Rambilli; not site split
+WEST_TRENTON,https://www.usgs.gov/data/pumping-rate-drawdown-and-atmospheric-pressure-data-hydraulic-tomography-experiment-former,official_catalog,raw_download_blocked,48 controlled pumping tests
+AAU,https://zenodo.org/records/24831920,scientific_dataset_catalog,raw_download_blocked,controlled thermal energy data
+REF022,https://apwrims.ap.gov.in/mis/groundwater,inherited reference,see original snapshot; not freshly verified,snapshots/empirical_gap_closure/README.md
+REF023,https://cgwb.gov.in/cgwbpnm/public/publication-detail/2096,inherited reference,see original snapshot; not freshly verified,snapshots/empirical_gap_closure/README.md
+REF024,https://data.edwardsaquifer.org/,inherited reference,see original snapshot; not freshly verified,snapshots/empirical_gap_closure/README.md
+REF025,https://data.opencity.in/dataset/db30f1db-1d19-45cd-ba5b-537f056718a8/resource/dd7bd503-884f-4040-a7d1-6dd34957729b/download/sia-certificate.pdf#page=3,inherited reference,see original snapshot; not freshly verified,snapshots/empirical_gap_closure/README.md
+REF026,https://doi.org/10.5066/P9Q1122I,inherited reference,see original snapshot; not freshly verified,snapshots/empirical_gap_closure/README.md
+REF027,https://ingres.iith.ac.in/home,inherited reference,see original snapshot; not freshly verified,snapshots/empirical_gap_closure/README.md
+REF028,https://kgs.ku.edu/kgs-data,inherited reference,see original snapshot; not freshly verified,snapshots/empirical_gap_closure/README.md
+REF029,https://nwdp.nwic.gov.in/dataset/andhra-pradesh-gw-sf/resource/7df4b96d-3af5-4b16-b714-74ff6426ff5f,inherited reference,see original snapshot; not freshly verified,snapshots/empirical_gap_closure/README.md
+REF030,https://parivesh.nic.in/newupgrade/#/trackYourProposal/proposal-details?proposalId=SIA%2FAP%2FINFRA2%2F576702%2F2026&proposal=1225250154,inherited reference,see original snapshot; not freshly verified,snapshots/empirical_gap_closure/README.md
+REF031,https://resources.adaniconnex.com/faqs/frequently-asked-questions-visakhapatnam,inherited reference,see original snapshot; not freshly verified,snapshots/empirical_gap_closure/README.md
+REF032,https://theprint.in/judiciary/google-adani-vizag-data-centre-got-green-nod-on-built-up-area-not-ops-andhra-govt-affidavit-explains/3025598/,inherited reference,see original snapshot; not freshly verified,snapshots/empirical_gap_closure/README.md
+REF033,https://www.data.opencity.in/dataset/vizag-hyperscale-data-center-documents,inherited reference,see original snapshot; not freshly verified,snapshots/empirical_gap_closure/README.md
+REF034,https://www.edwardsaquifer.org/groundwater-users/groundwater-use-reporting/,inherited reference,see original snapshot; not freshly verified,snapshots/empirical_gap_closure/README.md
+REF035,https://www.labor.communications.its.state.nc.us/elevPublic/scripts/e_pa_1d.cfm?state_id=27994,inherited reference,see original snapshot; not freshly verified,snapshots/empirical_gap_closure/README.md
+REF036,https://www.townofforestcity.com/planning-code-enforcement/building/public-access-building-permits,inherited reference,see original snapshot; not freshly verified,snapshots/empirical_gap_closure/README.md
+REF037,https://www.usgs.gov/data/hydrogeologic-aquifer-test-dataset-lower-mississippi-gulf-water-science-center-december-2021,inherited reference,see original snapshot; not freshly verified,snapshots/empirical_gap_closure/README.md
+REF038,https://zenodo.org/records/21262042,inherited reference,see original snapshot; not freshly verified,snapshots/empirical_gap_closure/README.md
+REF039,https://doi.ccs.ornl.gov/dataset/2cfa2292-3f9d-549c-b2d2-c9aff1557218,inherited reference,see original snapshot; not freshly verified,snapshots/global_dc_validation/README.md
+REF040,https://doi.org/10.1002/ese3.70116,inherited reference,see original snapshot; not freshly verified,snapshots/global_dc_validation/README.md
+REF041,https://doi.org/10.1016/j.apenergy.2025.127061,inherited reference,see original snapshot; not freshly verified,snapshots/global_dc_validation/README.md
+REF042,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52026DC0500,inherited reference,see original snapshot; not freshly verified,snapshots/global_dc_validation/README.md
+REF043,https://github.com/at-aaims/summit_power_and_thermal_data,inherited reference,see original snapshot; not freshly verified,snapshots/global_dc_validation/README.md
+REF044,https://github.com/greencalculus/data-center-water-benchmarks,inherited reference,see original snapshot; not freshly verified,snapshots/global_dc_validation/README.md
+REF045,https://ieeexplore.ieee.org/abstract/document/9645228,inherited reference,see original snapshot; not freshly verified,snapshots/global_dc_validation/README.md
+REF046,https://sustainability.google/intl/de_de/files/google-2026-environmental-report.pdf#page=96,inherited reference,see original snapshot; not freshly verified,snapshots/global_dc_validation/README.md
+REF047,https://www.ecs.umass.edu/irwin/mghpcc.pdf,inherited reference,see original snapshot; not freshly verified,snapshots/global_dc_validation/README.md
+REF048,https://www.mdpi.com/1424-8220/26/10/3025,inherited reference,see original snapshot; not freshly verified,snapshots/global_dc_validation/README.md
+REF049,https://www.mdpi.com/2227-9717/13/11/3465,inherited reference,see original snapshot; not freshly verified,snapshots/global_dc_validation/README.md
+REF050,https://www.sciencedirect.com/science/article/pii/S036054422603313X,inherited reference,see original snapshot; not freshly verified,snapshots/global_dc_validation/README.md
+REF051,https://zenodo.org/records/22256952,inherited reference,see original snapshot; not freshly verified,snapshots/global_dc_validation/README.md
+REF052,https://zenodo.org/records/23237930,inherited reference,see original snapshot; not freshly verified,snapshots/global_dc_validation/README.md
+OCWD,https://github.com/nicacevedo/data-center-externalities-modeling/tree/main/other_sources/ocwd_groundwater_gw1b,repository parent,WRMS pending in inspected report,"Frozen B4–B6 protocol, no new acquisition"
+PSCC,https://github.com/nicacevedo/data-center-externalities-modeling/tree/main/other_sources/pscc_m0_recovery_audit,repository parent,historical bundle unrecovered,Exact M0 gate remains blocked

@@ -1,0 +1,12 @@
+source,access_url,status,next_action
+Google historical panel,https://github.com/DumitruAndriuta/data-centre-water-energy/blob/main/data/panel_water_merged_2022_2025.csv,128 rows acquired remotely and transcribed locally,Check against original annual PDF and license
+NREL LA cooling tower,https://www.nrel.gov/docs/fy19osti/73911.pdf,145 published daily table rows acquired,Visually verify appendices and seek original records
+MGHPCC,https://lass.cs.umass.edu/papers/pdf/mghpcc-ic.pdf,24 approximate monthly figure points only,Request original IT mechanical water weather series
+The Dalles,https://www.thedalles.gov/business/google_data_centers/index.php,21 secondary annual city figures acquired; official workbook listed not downloaded,Retrieve original XLSX and map meter periods and source blending
+North China,https://www.sciencedirect.com/science/article/pii/S036054422603313X,Study reported; raw not acquired,Request measured daily water and aligned load controls weather
+HAWK,https://doi.org/10.1016/j.apenergy.2025.127061,Published quantitative summary only; data not available for redistribution,Ask authors for permitted deidentified sample
+Lulea,https://zenodo.org/records/23237930,Public 1.4 MB archive listed; not downloaded,Download and verify MD5 a4f36e66f19244f00a449428104c8e97
+Spain wet cooling pilot,https://zenodo.org/records/10806201,Public 132 steady state experiments listed; archive not downloaded,Download and verify MD5 ac94e0076a9217b58e032a2545bf9fc4
+Frontier,https://doi.ccs.ornl.gov/dataset/2cfa2292-3f9d-549c-b2d2-c9aff1557218,Globus dataset listed; no job files downloaded,Select bounded day and retrieve via Globus
+Harvard HPC,https://github.com/fasrc/hpc_sustainability_dataset,Repository listing obtained; binary/LFS archives not retrieved,Fetch one common day IPMI DCGM weather; verify job identifiers
+AP telemetry,https://nwdp.nwic.gov.in/dataset/ground-water-level-telemetry-hourly-andhra-pradesh-ground-water-department/resource/b57798f7-9a87-423f-9b99-c7d15eacc902,Catalog accessible; CSV/API inaccessible,Download and inspect well identity and datum

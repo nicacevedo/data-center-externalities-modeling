@@ -1,0 +1,550 @@
+{
+  "meta_named": 20,
+  "microsoft_named": 29,
+  "countries_union": 17,
+  "meta_panel_complete_pairs": 84,
+  "meta_positive_withdrawal": 19,
+  "meta_fraction_median": 0.6666666666666666,
+  "meta_fraction_weighted": 0.6111731843575419,
+  "meta_fraction_min_positive_withdrawal": 0.0,
+  "meta_fraction_max": 0.9629629629629629,
+  "meta_fraction_robust_subset": [
+    0.36943607764390896,
+    0.6843971631205674,
+    0.8660801564027371
+  ],
+  "meta_2025_cohort": 18,
+  "meta_2024_pooled_k": 0.21913822706562724,
+  "meta_2025_metrics": {
+    "pooled_2024": {
+      "WAPE": 0.7343344491818173,
+      "bias_fraction": 0.23184520451771412,
+      "MAE_m3": 138061.3277740567
+    },
+    "site_2024": {
+      "WAPE": 0.5044943629558241,
+      "bias_fraction": 0.45225691565323495,
+      "MAE_m3": 94849.37235589595
+    },
+    "volume_persistence": {
+      "WAPE": 0.26398210290827745,
+      "bias_fraction": -0.03579418344519014,
+      "MAE_m3": 49630.95450133333
+    }
+  },
+  "meta_2025_sensitivity_100000": {
+    "n": 16,
+    "metrics": {
+      "pooled_2024": {
+        "WAPE": 0.7204267284564062,
+        "bias_fraction": 0.30458028772232004,
+        "MAE_m3": 136526.03585958536
+      },
+      "site_2024": {
+        "WAPE": 0.3485762112045117,
+        "bias_fraction": 0.29027374193046107,
+        "MAE_m3": 66057.69390687629
+      },
+      "volume_persistence": {
+        "WAPE": 0.2109862671660425,
+        "bias_fraction": 0.04369538077403248,
+        "MAE_m3": 39983.411968500004
+      }
+    }
+  },
+  "meta_2025_sensitivity_500000": {
+    "n": 13,
+    "metrics": {
+      "pooled_2024": {
+        "WAPE": 0.699174500928251,
+        "bias_fraction": 0.2662662650623285,
+        "MAE_m3": 148416.73960553703
+      },
+      "site_2024": {
+        "WAPE": 0.2946925531367686,
+        "bias_fraction": 0.23063181529244134,
+        "MAE_m3": 62555.63934972363
+      },
+      "volume_persistence": {
+        "WAPE": 0.20438957475994515,
+        "bias_fraction": 0.02331961591220852,
+        "MAE_m3": 43386.64275507692
+      }
+    }
+  },
+  "cross_operator": {
+    "meta_k": 0.17758765308502097,
+    "ms_k": 0.296442489025909,
+    "meta_to_ms": {
+      "WAPE": 0.7775511266095095,
+      "bias_fraction": -0.4009372486765894,
+      "MAE_m3": 130989.59515060917
+    },
+    "ms_to_meta": {
+      "WAPE": 0.9879518274634681,
+      "bias_fraction": 0.6692742084044867,
+      "MAE_m3": 167356.25091427847
+    },
+    "ms_n": 28,
+    "ms_min": 0.013755357902949836,
+    "ms_max": 3.7885621504600397,
+    "ms_median": 0.28177270833163803
+  },
+  "meta_const_1_8_consumption": {
+    "WAPE": 15.584235119335741,
+    "bias_fraction": 15.584235119335741,
+    "MAE_m3": 1613451.6377076001
+  },
+  "meta_fraction_prediction": {
+    "fixed_0_8": {
+      "WAPE": 0.36599634369287026,
+      "bias_fraction": 0.3089579524680074,
+      "MAE_m3": 37891.97195784
+    },
+    "loo_weighted": {
+      "WAPE": 0.3280546440100234,
+      "bias_fraction": 0.010012142552000097,
+      "MAE_m3": 33963.82938158063
+    }
+  },
+  "esif_conditional": {
+    "air_delta_range": [
+      8.8,
+      10.400000000000002
+    ],
+    "liquid_delta_range": [
+      12.599999999999998,
+      14.899999999999999
+    ],
+    "liquid_fraction_range": [
+      0.7959157626037013,
+      0.8302631578947369
+    ],
+    "mean_fraction": 0.8097594891459141
+  },
+  "google": {
+    "named_sites": 40,
+    "combined_operator_locations": 89,
+    "countries_markets_union": 23,
+    "weighted_fraction_named": 0.7657576844875015,
+    "weighted_fraction_all_printed": 0.7759180061937767,
+    "named_fraction_quantiles": [
+      0.14010989010989014,
+      0.7061107065476352,
+      0.8368459658444483
+    ],
+    "subset_10mgal": [
+      0.5112149532710281,
+      0.7707283554741181,
+      0.861980304912242
+    ],
+    "google_to_meta": {
+      "WAPE": 0.3340020820091191,
+      "bias_fraction": 0.2529307634667529,
+      "MAE_m3": 34579.5736581733
+    },
+    "meta_to_google": {
+      "WAPE": 0.22841285374297318,
+      "bias_fraction": -0.201871301145895,
+      "MAE_m3": 54.84049860335197
+    },
+    "google_fixed_0_8": {
+      "WAPE": 0.09856254067421581,
+      "bias_fraction": 0.04471690745802424,
+      "MAE_m3": 23.664250000000003
+    }
+  },
+  "meta_examples": [
+    {
+      "site": "Clonee",
+      "withdrawal_intensity": 0.46096568409729755,
+      "consumption_intensity": 0.11844257160833342,
+      "consumed_fraction": 0.2569444444444444,
+      "fraction_lo": 0.25259515570934254,
+      "fraction_hi": 0.2613240418118467
+    },
+    {
+      "site": "Forest City",
+      "withdrawal_intensity": 0.030358827033659743,
+      "consumption_intensity": 0.012143530813463898,
+      "consumed_fraction": 0.4,
+      "fraction_lo": 0.2727272727272727,
+      "fraction_hi": 0.5555555555555556
+    },
+    {
+      "site": "Huntsville",
+      "withdrawal_intensity": 0.3067340724064772,
+      "consumption_intensity": 0.2803483457478555,
+      "consumed_fraction": 0.9139784946236559,
+      "fraction_lo": 0.9037433155080213,
+      "fraction_hi": 0.9243243243243243
+    },
+    {
+      "site": "Mesa",
+      "withdrawal_intensity": 1.0079068103729951,
+      "consumption_intensity": 0.7465976373133298,
+      "consumed_fraction": 0.7407407407407407,
+      "fraction_lo": 0.7300613496932515,
+      "fraction_hi": 0.7515527950310559
+    },
+    {
+      "site": "Prineville",
+      "withdrawal_intensity": 0.10397230595605979,
+      "consumption_intensity": 0.06476963321852905,
+      "consumed_fraction": 0.6229508196721312,
+      "fraction_lo": 0.6097560975609756,
+      "fraction_hi": 0.6363636363636364
+    }
+  ],
+  "esif_march_remote_audit": {
+    "raw_rows": 12651,
+    "unique_timestamps": 12602,
+    "excluded_conflicting_timestamps": 49,
+    "remaining": 12553,
+    "eligible_positive_heat_rows": 12545,
+    "air_delta_p05_p50_p95": [
+      9.45,
+      10.5,
+      11.088
+    ],
+    "liquid_delta_p05_p50_p95": [
+      12.89,
+      13.44,
+      14.73
+    ],
+    "liquid_fraction_p05_p50_p95": [
+      0.8038113246768951,
+      0.820726839131111,
+      0.8352247359153087
+    ],
+    "mean_air_kw": 172.5332323634943,
+    "mean_liquid_kw": 787.4365332801948,
+    "status": "executed via GitHub connector JS; reproduce using audit_esif.py with source file; raw bytes not retained locally"
+  },
+  "rolling_validation": [
+    {
+      "year": 2022,
+      "prior_energy_cutoff_mwh": 0,
+      "n": 15,
+      "model": "pooled",
+      "WAPE": 0.8361612964445325,
+      "bias_fraction": 0.2234222904108927,
+      "MAE_m3": 158893.78420926968
+    },
+    {
+      "year": 2022,
+      "prior_energy_cutoff_mwh": 0,
+      "n": 15,
+      "model": "site_intensity",
+      "WAPE": 0.37351374618331645,
+      "bias_fraction": 0.21079269844516732,
+      "MAE_m3": 70977.94748167321
+    },
+    {
+      "year": 2022,
+      "prior_energy_cutoff_mwh": 0,
+      "n": 15,
+      "model": "volume_persistence",
+      "WAPE": 0.22841965471447548,
+      "bias_fraction": -0.013280212483399743,
+      "MAE_m3": 43406.05512320001
+    },
+    {
+      "year": 2022,
+      "prior_energy_cutoff_mwh": 100000,
+      "n": 13,
+      "model": "pooled",
+      "WAPE": 0.8558991153680728,
+      "bias_fraction": 0.22996451037277846,
+      "MAE_m3": 178943.85913928968
+    },
+    {
+      "year": 2022,
+      "prior_energy_cutoff_mwh": 100000,
+      "n": 13,
+      "model": "site_intensity",
+      "WAPE": 0.35795028874194873,
+      "bias_fraction": 0.2095812790667032,
+      "MAE_m3": 74837.09808481556
+    },
+    {
+      "year": 2022,
+      "prior_energy_cutoff_mwh": 100000,
+      "n": 13,
+      "model": "volume_persistence",
+      "WAPE": 0.2047353760445682,
+      "bias_fraction": 0.020891364902506964,
+      "MAE_m3": 42804.27171138461
+    },
+    {
+      "year": 2022,
+      "prior_energy_cutoff_mwh": 500000,
+      "n": 10,
+      "model": "pooled",
+      "WAPE": 0.8177406636093454,
+      "bias_fraction": 0.1557058439400988,
+      "MAE_m3": 206468.8591236625
+    },
+    {
+      "year": 2022,
+      "prior_energy_cutoff_mwh": 500000,
+      "n": 10,
+      "model": "site_intensity",
+      "WAPE": 0.27531233430595997,
+      "bias_fraction": 0.11559876766903898,
+      "MAE_m3": 69512.7759893073
+    },
+    {
+      "year": 2022,
+      "prior_energy_cutoff_mwh": 500000,
+      "n": 10,
+      "model": "volume_persistence",
+      "WAPE": 0.1904047976011994,
+      "bias_fraction": 0.019490254872563714,
+      "MAE_m3": 48074.7296568
+    },
+    {
+      "year": 2023,
+      "prior_energy_cutoff_mwh": 0,
+      "n": 15,
+      "model": "pooled",
+      "WAPE": 0.8181280707874297,
+      "bias_fraction": 0.2960284852093026,
+      "MAE_m3": 151131.2400310202
+    },
+    {
+      "year": 2023,
+      "prior_energy_cutoff_mwh": 0,
+      "n": 15,
+      "model": "site_intensity",
+      "WAPE": 0.48297282819031995,
+      "bias_fraction": 0.37910184318470685,
+      "MAE_m3": 89218.65051695208
+    },
+    {
+      "year": 2023,
+      "prior_energy_cutoff_mwh": 0,
+      "n": 15,
+      "model": "volume_persistence",
+      "WAPE": 0.2445355191256831,
+      "bias_fraction": 0.028688524590163952,
+      "MAE_m3": 45172.580622400004
+    },
+    {
+      "year": 2023,
+      "prior_energy_cutoff_mwh": 100000,
+      "n": 14,
+      "model": "pooled",
+      "WAPE": 0.8223379034309392,
+      "bias_fraction": 0.2965892919720971,
+      "MAE_m3": 159424.3144346747
+    },
+    {
+      "year": 2023,
+      "prior_energy_cutoff_mwh": 100000,
+      "n": 14,
+      "model": "site_intensity",
+      "WAPE": 0.42243506134199993,
+      "bias_fraction": 0.3163910431772737,
+      "MAE_m3": 81896.28590222695
+    },
+    {
+      "year": 2023,
+      "prior_energy_cutoff_mwh": 100000,
+      "n": 14,
+      "model": "volume_persistence",
+      "WAPE": 0.2398884239888424,
+      "bias_fraction": 0.039051603905160416,
+      "MAE_m3": 46506.48763199999
+    },
+    {
+      "year": 2023,
+      "prior_energy_cutoff_mwh": 500000,
+      "n": 11,
+      "model": "pooled",
+      "WAPE": 0.8760971095466561,
+      "bias_fraction": 0.3264420366116426,
+      "MAE_m3": 195666.9110219688
+    },
+    {
+      "year": 2023,
+      "prior_energy_cutoff_mwh": 500000,
+      "n": 11,
+      "model": "site_intensity",
+      "WAPE": 0.4493728194665637,
+      "bias_fraction": 0.34389612187225,
+      "MAE_m3": 100362.60880686404
+    },
+    {
+      "year": 2023,
+      "prior_energy_cutoff_mwh": 500000,
+      "n": 11,
+      "model": "volume_persistence",
+      "WAPE": 0.23266563944530055,
+      "bias_fraction": 0.06933744221879816,
+      "MAE_m3": 51963.379944000015
+    },
+    {
+      "year": 2024,
+      "prior_energy_cutoff_mwh": 0,
+      "n": 16,
+      "model": "pooled",
+      "WAPE": 0.5011292629246543,
+      "bias_fraction": 0.044345119382112996,
+      "MAE_m3": 99117.23724777103
+    },
+    {
+      "year": 2024,
+      "prior_energy_cutoff_mwh": 0,
+      "n": 16,
+      "model": "site_intensity",
+      "WAPE": 0.33932388552538306,
+      "bias_fraction": 0.03004926955600306,
+      "MAE_m3": 67114.11317145862
+    },
+    {
+      "year": 2024,
+      "prior_energy_cutoff_mwh": 0,
+      "n": 16,
+      "model": "volume_persistence",
+      "WAPE": 0.34569377990430616,
+      "bias_fraction": -0.12320574162679424,
+      "MAE_m3": 68374.00034849999
+    },
+    {
+      "year": 2024,
+      "prior_energy_cutoff_mwh": 100000,
+      "n": 16,
+      "model": "pooled",
+      "WAPE": 0.5011292629246543,
+      "bias_fraction": 0.044345119382112996,
+      "MAE_m3": 99117.23724777103
+    },
+    {
+      "year": 2024,
+      "prior_energy_cutoff_mwh": 100000,
+      "n": 16,
+      "model": "site_intensity",
+      "WAPE": 0.33932388552538306,
+      "bias_fraction": 0.03004926955600306,
+      "MAE_m3": 67114.11317145862
+    },
+    {
+      "year": 2024,
+      "prior_energy_cutoff_mwh": 100000,
+      "n": 16,
+      "model": "volume_persistence",
+      "WAPE": 0.34569377990430616,
+      "bias_fraction": -0.12320574162679424,
+      "MAE_m3": 68374.00034849999
+    },
+    {
+      "year": 2024,
+      "prior_energy_cutoff_mwh": 500000,
+      "n": 13,
+      "model": "pooled",
+      "WAPE": 0.48801937340908913,
+      "bias_fraction": 0.08603067746686588,
+      "MAE_m3": 106009.71523420034
+    },
+    {
+      "year": 2024,
+      "prior_energy_cutoff_mwh": 500000,
+      "n": 13,
+      "model": "site_intensity",
+      "WAPE": 0.28318243773171536,
+      "bias_fraction": 0.07309109556375049,
+      "MAE_m3": 61514.13492779733
+    },
+    {
+      "year": 2024,
+      "prior_energy_cutoff_mwh": 500000,
+      "n": 13,
+      "model": "volume_persistence",
+      "WAPE": 0.29222520107238603,
+      "bias_fraction": -0.05630026809651475,
+      "MAE_m3": 63478.44376246153
+    },
+    {
+      "year": 2025,
+      "prior_energy_cutoff_mwh": 0,
+      "n": 18,
+      "model": "pooled",
+      "WAPE": 0.7343344491818173,
+      "bias_fraction": 0.23184520451771412,
+      "MAE_m3": 138061.3277740567
+    },
+    {
+      "year": 2025,
+      "prior_energy_cutoff_mwh": 0,
+      "n": 18,
+      "model": "site_intensity",
+      "WAPE": 0.5044943629558241,
+      "bias_fraction": 0.45225691565323495,
+      "MAE_m3": 94849.37235589595
+    },
+    {
+      "year": 2025,
+      "prior_energy_cutoff_mwh": 0,
+      "n": 18,
+      "model": "volume_persistence",
+      "WAPE": 0.26398210290827745,
+      "bias_fraction": -0.03579418344519014,
+      "MAE_m3": 49630.95450133333
+    },
+    {
+      "year": 2025,
+      "prior_energy_cutoff_mwh": 100000,
+      "n": 16,
+      "model": "pooled",
+      "WAPE": 0.7204267284564062,
+      "bias_fraction": 0.30458028772232004,
+      "MAE_m3": 136526.03585958536
+    },
+    {
+      "year": 2025,
+      "prior_energy_cutoff_mwh": 100000,
+      "n": 16,
+      "model": "site_intensity",
+      "WAPE": 0.3485762112045117,
+      "bias_fraction": 0.29027374193046107,
+      "MAE_m3": 66057.69390687629
+    },
+    {
+      "year": 2025,
+      "prior_energy_cutoff_mwh": 100000,
+      "n": 16,
+      "model": "volume_persistence",
+      "WAPE": 0.2109862671660425,
+      "bias_fraction": 0.04369538077403248,
+      "MAE_m3": 39983.411968500004
+    },
+    {
+      "year": 2025,
+      "prior_energy_cutoff_mwh": 500000,
+      "n": 13,
+      "model": "pooled",
+      "WAPE": 0.699174500928251,
+      "bias_fraction": 0.2662662650623285,
+      "MAE_m3": 148416.73960553703
+    },
+    {
+      "year": 2025,
+      "prior_energy_cutoff_mwh": 500000,
+      "n": 13,
+      "model": "site_intensity",
+      "WAPE": 0.2946925531367686,
+      "bias_fraction": 0.23063181529244134,
+      "MAE_m3": 62555.63934972363
+    },
+    {
+      "year": 2025,
+      "prior_energy_cutoff_mwh": 500000,
+      "n": 13,
+      "model": "volume_persistence",
+      "WAPE": 0.20438957475994515,
+      "bias_fraction": 0.02331961591220852,
+      "MAE_m3": 43386.64275507692
+    }
+  ]
+}

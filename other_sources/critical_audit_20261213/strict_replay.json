@@ -1,0 +1,63 @@
+{
+  "manifest_failures": [],
+  "jobs": {
+    "empirical_gap_closure/umatilla_check.py": {
+      "status": "PASS",
+      "failures": [],
+      "files": {
+        "umatilla_result.json": true
+      },
+      "exit_code": 0
+    },
+    "empirical_gap_closure/vizag_check.py": {
+      "status": "PASS",
+      "failures": [],
+      "files": {
+        "vizag_result.json": true
+      },
+      "exit_code": 0
+    },
+    "vizag_data_gap_closure/run.py": {
+      "status": "PASS",
+      "failures": [],
+      "files": {
+        "results.json": true,
+        "static_sensitivity.csv": true,
+        "diffusion_sensitivity.csv": true
+      },
+      "exit_code": 0
+    },
+    "global_dc_validation/run.py": {
+      "status": "PASS",
+      "failures": [],
+      "files": {
+        "results.json": true,
+        "meta_2025_derived.csv": true,
+        "microsoft_derived.csv": true,
+        "meta_2025_predictions.csv": true,
+        "esif_derived.csv": true,
+        "google_derived.csv": true,
+        "rolling_validation.csv": true
+      },
+      "exit_code": 0
+    },
+    "targeted_dc_validation/run.py": {
+      "status": "PASS",
+      "failures": [],
+      "files": {
+        "results.json": true,
+        "tower_metrics.csv": true,
+        "tower_predictions.csv": true,
+        "google_metrics.csv": true,
+        "dalles_boundary_comparison.csv": true
+      },
+      "exit_code": 0
+    }
+  },
+  "excluded": [
+    "ESIF March raw telemetry: not replayed; prior reported results hardcoded in global script",
+    "AP live acquisition: not run",
+    "Umatilla and initial Vizag: published-number arithmetic only"
+  ],
+  "status": "PASS"
+}

@@ -1,0 +1,11 @@
+{
+  "evidence": "published analytical response estimates; descriptive only",
+  "detected_distance_ratio": 1.3661971830985915,
+  "detected_drawdown_ratio": 1.7733333333333334,
+  "minimum_max_abs_error_monotone_ft": 2.9000000000000004,
+  "monotone_two_point_projection_ft": 10.4,
+  "distance_detection_auc": 0.3333333333333333,
+  "pair_count": 6,
+  "ambiguous_well_excluded": true,
+  "non_detection_not_zero_true_drawdown": true
+}

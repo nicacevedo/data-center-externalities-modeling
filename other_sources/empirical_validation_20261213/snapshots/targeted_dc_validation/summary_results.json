@@ -1,0 +1,44 @@
+{
+  "status": "EXPLORATORY_AGGREGATE_EXTRACT_FROM_LOCAL_RESULTS",
+  "tower_ratios": [
+    {
+      "regime": "baseline",
+      "scenario": "primary",
+      "ratio_L_per_kWh_cooling": 1.773667574249638,
+      "train_ratio_L_per_kWh_cooling": 1.7741124943981945,
+      "test_ratio_L_per_kWh_cooling": 1.7729863367688075
+    },
+    {
+      "regime": "baseline",
+      "scenario": "baseline_first_64",
+      "ratio_L_per_kWh_cooling": 1.7627588125404228,
+      "train_ratio_L_per_kWh_cooling": 1.765571172683542,
+      "test_ratio_L_per_kWh_cooling": 1.7587265396596796
+    },
+    {
+      "regime": "treated",
+      "scenario": "primary",
+      "ratio_L_per_kWh_cooling": 1.579236101727622,
+      "train_ratio_L_per_kWh_cooling": 1.6195263602575738,
+      "test_ratio_L_per_kWh_cooling": 1.4803121207933623
+    }
+  ],
+  "google_max_balance_residual_Mgal": 0.03,
+  "mghpcc": {
+    "n": 24,
+    "first_year_mean_kL": 1429.1666666666667,
+    "second_year_mean_kL": 1733.3333333333333,
+    "annual_mean_wape": 23.277243589743588,
+    "seasonal_lag_wape": 17.548076923076923,
+    "annual_mean_mae_kL": 403.4722222222222,
+    "seasonal_lag_mae_kL": 304.1666666666667,
+    "min_kL": 1000,
+    "max_kL": 2500
+  },
+  "dalles_2025_nominal_year": {
+    "operator_minus_city_Mgal": 105.5860899999999,
+    "city_over_operator_withdrawal_pct": 83.86274033318051,
+    "interpretation": "Unresolved reporting boundary; not an inferred withdrawal source."
+  },
+  "full_results": "Original complete archive: targeted_dc_validation/results.json; Google and tower aggregate metrics are separate CSVs."
+}

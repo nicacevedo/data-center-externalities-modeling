@@ -1,0 +1,14 @@
+claim_id,evidence_id,status,supported_claim,nonclaim,snapshot_artifact
+C01,META,CONDITIONAL_BASELINE_CHALLENGED,2025 WAPE 73.43/50.45/26.40 pooled/site/persistence; 18 campuses,No causal load effect or hourly prediction,snapshots/global_dc_validation/results.json
+C02,GOOGLE_PANEL,CONDITIONAL_RECONSTRUCTION,Prior-site fraction WAPE 3.75/3.16/5.09% in 2023–25,Observed current withdrawal; secondary transcription; not forecast,snapshots/targeted_dc_validation/google_metrics.csv
+C03,META,CAMPUS_YEAR_ACCOUNTING,2025 PRN 38/61 Mgal; FC 2/5 Mgal consumption/withdrawal,No historical building or groundwater attribution; rounding,snapshots/global_dc_validation/meta_2025_derived.csv
+C04,ESIF_MONTH,MEASURED_PATHWAY_PARTIAL,"March remote audit median liquid share 82.07%, 49 conflicting timestamp groups excluded",Raw not locally retained; no chip capture or water; same site,snapshots/global_dc_validation/results.json
+C05,TOWER,COMPONENT_BENCHMARK,"Conventional proportional 9.10%, alternative weather 4.83% WAPE","Building tower, not DC; no treatment causal claim",snapshots/targeted_dc_validation/tower_metrics.csv
+C06,MGHPCC,WEAK_DESCRIPTIVE,Seasonal 17.55% vs constant 23.28% WAPE,"Approximate figure, not robust to digitization uncertainty",snapshots/targeted_dc_validation/results.json
+C07,DALLES,BOUNDARY_UNRESOLVED,105.586 Mgal nominal-year operator minus city proxy 2025,Not evidence of groundwater extraction,snapshots/targeted_dc_validation/dalles_boundary_comparison.csv
+C08,AP_MANDAL,STATIC_SCENARIO,246 m3/day full local groundwater pulse +3.526/+0.310/+0.344 pp,"No actual source share, head impact or entitlement",snapshots/vizag_data_gap_closure/results.json
+C09,MUD_EC,DESIGN_ONLY,246 fresh +61 recycled =307 m3/day,Not measured or cooling-only WUE,snapshots/empirical_gap_closure/vizag_result.json
+C10,UMATILLA,DESCRIPTIVE_COUNTEREXAMPLE,Distance-only monotone model minimum max error 2.9 ft for two detections,"Published response estimates, no generalization or AP transfer",snapshots/empirical_gap_closure/umatilla_result.json
+C11,GW_TELEM,CATALOG_ONLY,AP high frequency listing located,"Raw, QA, forcing, network unidentified",snapshots/empirical_gap_closure/README.md
+C12,OCWD,BLOCKED,WRMS pending in frozen parent; B7 not earned,No substitute AP or synthetic forcing,snapshots/empirical_gap_closure/README.md
+C13,PSCC,BLOCKED,Exact M0 unrecovered in parent,M0_new not historical reproduction,snapshots/empirical_gap_closure/README.md

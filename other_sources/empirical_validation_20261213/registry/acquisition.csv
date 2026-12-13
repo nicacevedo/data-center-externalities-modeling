@@ -1,0 +1,12 @@
+gap_id,priority,target,status,acceptance_evidence,claim_ids
+A01,1,The Dalles original meter workbook,BLOCKED_DOWNLOAD,"Original bytes/hash; service dates, meter identity, sources, blending",C07
+A02,1,Lulea experimental archive,CATALOG_ONLY,"Archive hash/licensing; measured Q, airflow, AC and case identity",C04
+A03,1,Almeria tower archive,CATALOG_ONLY,"Archive hash/license; heat, measured makeup (if available), flow/weather",C05
+A04,1,AP telemetry/manual/rainfall,BLOCKED_DOWNLOAD,"CSV, station IDs, datum/screen, QA, actual cadence",C11
+A05,1,AP managed pumping/recharge/source allocation,ACCESS_REQUIRED,"Measured forcing, source entitlement/capacity, polygon crosswalk",C08;C11
+A06,2,North China/MGHPCC,ACCESS_REQUIRED,"Joint observed daily water/load, controls, weather and raw scope",C05;C06
+A07,2,HAWK/AAU/PSNC,PARTIAL,Original data and configuration/setpoint boundaries; PSNC power absent,C04
+A08,2,West Trenton,CATALOG_ONLY,Raw 48 pumping tests with pressure and interval identity,C10
+A09,2,Frontier/Harvard,CATALOG_ONLY,"Bounded complete job/day, node AC/component join",C04
+A10,1,OCWD WRMS,PENDING_DELIVERY,Existing frozen S* contract,C12
+A11,2,Exact historical PSCC bundle,ACCESS_REQUIRED,"Author-side code, inputs and result provenance",C13

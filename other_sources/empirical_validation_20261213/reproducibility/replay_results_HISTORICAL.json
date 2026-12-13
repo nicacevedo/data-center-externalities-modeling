@@ -1,0 +1,44 @@
+{
+  "ap_download": "NOT_RUN: requires external network; catalog does not establish observations",
+  "empirical_gap_closure/umatilla_check.py": {
+    "csv_byte_differences": [],
+    "exit_code": 0,
+    "numerical_json_match": true,
+    "status": "PASS"
+  },
+  "empirical_gap_closure/vizag_check.py": {
+    "csv_byte_differences": [],
+    "exit_code": 0,
+    "numerical_json_match": true,
+    "status": "PASS"
+  },
+  "esif_raw_march": "NOT_REPLAYED: pinned raw file not included; prior remote audit retained as a reported execution",
+  "global_dc_validation/run.py": {
+    "csv_byte_differences": [],
+    "exit_code": 0,
+    "numerical_json_match": true,
+    "status": "PASS"
+  },
+  "scientific_scope": "Numerical replay only; no original-meter, source-license, or model validation implied.",
+  "targeted_dc_validation/run.py": {
+    "csv_byte_differences": [],
+    "exit_code": 0,
+    "numerical_json_match": true,
+    "status": "PASS"
+  },
+  "vizag_data_gap_closure/run.py": {
+    "csv_byte_differences": [],
+    "current_input_hashes": {
+      "mandal_2024.csv": "192fb43679f77268a92db3d3f193cea909e8c949e6b8066647eac876beb6569e",
+      "source_ledger.csv": "fae7ce16aaeb3405f4da80071ff3586b8bd684c0ebbd55e40053c3964e911073"
+    },
+    "exit_code": 0,
+    "historical_input_hashes": {
+      "mandal_2024.csv": "192fb43679f77268a92db3d3f193cea909e8c949e6b8066647eac876beb6569e",
+      "source_ledger.csv": "fae7ce16aaeb3405f4da80071ff3586b8bd684c0ebbd55e40053c3964e911073"
+    },
+    "historical_input_hashes_match_current": true,
+    "numerical_json_match": true,
+    "status": "PASS"
+  }
+}
