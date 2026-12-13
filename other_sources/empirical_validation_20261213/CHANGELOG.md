@@ -1,0 +1,6 @@
+# Changelog — December 13, 2026
+
+- Four exploratory passes consolidated (AP/Umatilla/Vizag source discovery; Vizag static screening; global facility validation; targeted field and accounting validation). Historical versioned records preserved in CHANGELOG_HISTORICAL.md and original archive.
+- Critical audit: mathematical counterexamples and 300 LP checks; strict replay fixes and fault injection; Google unit errata; evidence deduplication; physical/code/repo issues; unresolved scientific gates. Existing frozen models not repaired in this release.
+- GitHub write access initially failed, subsequently recovered. PR #1 created on research/empirical-validation-and-audit-20261213 with two public indexes.
+- Detailed research handoff published: original research narratives, source/data/claims/acquisition registries, selected aggregate results, model and validation protocols, audit ledger and executable checks. An initial connector extraction created invalid placeholder text; follow-up commit replaced those placeholders with actual retrieved content. Original byte-preserved archive is the reference for full replay. A23 private-source detail omitted from public copy. No parent scientific package altered. No new experiment claimed by this transfer.
