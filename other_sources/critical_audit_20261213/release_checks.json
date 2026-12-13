@@ -1,0 +1,64 @@
+{
+  "meta_rounding_sensitivity": {
+    "draws": 10000,
+    "cohort": 18,
+    "models": [
+      "pooled",
+      "site_intensity",
+      "volume_persistence"
+    ],
+    "minimum_WAPE": [
+      0.7263959179937425,
+      0.48747213462065636,
+      0.2563289122382652
+    ],
+    "maximum_WAPE": [
+      0.741482289051109,
+      0.5226121092661076,
+      0.27182565093285804
+    ],
+    "persistence_wins": 10000,
+    "scope": "independent uniform rounding perturbations, not confidence intervals or exhaustive bounds"
+  },
+  "google_overlap": {
+    "matched": 40,
+    "identical_all_three": 40,
+    "scope": "normalized site keys, same source year, not independent validation"
+  },
+  "unit_corrections": {
+    "meta_to_google": {
+      "old_value_mislabeled_m3": 54.84049860335197,
+      "actual_unit": "million US gallons",
+      "corrected_MAE_m3": 207593.86965356406,
+      "WAPE_unchanged": 0.22841285374297318
+    },
+    "google_fixed_0_8": {
+      "old_value_mislabeled_m3": 23.664250000000003,
+      "actual_unit": "million US gallons",
+      "corrected_MAE_m3": 89578.930809522,
+      "WAPE_unchanged": 0.09856254067421581
+    }
+  },
+  "fault_injection": {
+    "no_op": {
+      "old_exit": 0,
+      "strict_status": "FAIL",
+      "strict_failures": [
+        "missing generated results.json",
+        "missing generated meta_2025_derived.csv",
+        "missing generated microsoft_derived.csv",
+        "missing generated meta_2025_predictions.csv",
+        "missing generated esif_derived.csv",
+        "missing generated google_derived.csv",
+        "missing generated rolling_validation.csv"
+      ]
+    },
+    "corrupt_csv": {
+      "old_exit": 0,
+      "strict_status": "FAIL",
+      "strict_failures": [
+        "mismatch meta_2025_predictions.csv"
+      ]
+    }
+  }
+}
